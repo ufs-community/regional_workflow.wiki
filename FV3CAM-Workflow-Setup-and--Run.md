@@ -1,11 +1,36 @@
 ## Contents
-1. Description
-2. Get the workflow
-   * Clone the Application
+1. [Description](#description)
+2. [Get the workflow](#get-the-workflow)
+   * Clone the repository
    * Check out source components (manage_external) 
-3. Setup the workflow
+3. [Build the programs](#build-the-programs)
+4. Setup the workflow
    * Real-time workflow
    * Retrospective runs
-4. Run FV3CAM forecast
-5. Post-processing
-6. Verification
+5. Run FV3CAM forecast
+6. Post-processing
+7. Verification
+
+
+## Description
+
+This is the application for regional FV3 forecast and preprocessing as well as post-process at convection-allowing scale.
+
+## Get the workflow
+
+To retrieve the repository from GitHub, following these steps (let current working directory be `BASEDIR`):
+1. Clone the **regional_workflow** repository  
+  `$> git clone https://${GITHUBUSER}@github.com/NOAA-EMC/regional_workflow`  
+ or if you have forked the repository on Github (see [[for developers]])  
+  `$> git clone https://${GITHUBUSER}@github.com/GITHUBUSER/regional_workflow`  
+  Here, `${GITHUBUSER}` is your user name on Github.
+2. Clone the authoritative repositories (currently hosted in VLab). A script named _checkout.sh_ will perform these cloning operations.
+  `$> cd sorc`  
+  `$> checkout.sh`
+
+## Build the programs
+
+On any supported platform, run this command to build all the programs
+
+  `$> cd sorc`  
+  `$> build_all.sh`
