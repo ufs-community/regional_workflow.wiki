@@ -30,7 +30,7 @@ To retrieve the repository from GitHub, following these steps (let current worki
 
 ## Build the programs
 
-On any supported platform, run this command to build all the programs
+On any supported platform (i.e. **Jet**/**Theia**/**WCOSS-Phase3**/**Cheyenne**/**Odin**/**Stampede**), run this command to build all the programs
 
   `$> cd sorc`  
   `$> build_all.sh`
