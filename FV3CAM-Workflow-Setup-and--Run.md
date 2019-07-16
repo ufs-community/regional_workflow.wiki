@@ -6,8 +6,11 @@
 3. [Build the programs](#build-the-programs)
 4. Setup the workflow
    * Real-time workflow
-   * Retrospective runs
+   * Retrospective (or research) runs
 5. Run FV3CAM forecast
+   * Default run (without DA)
+   * Runs with CCPP physical implementations
+   * DA specific issues
 6. Post-processing
 7. Verification
 
