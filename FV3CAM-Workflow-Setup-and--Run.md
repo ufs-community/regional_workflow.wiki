@@ -33,7 +33,16 @@ To retrieve the repository from GitHub, following these steps (let current worki
 
 ## Build the programs
 
-On any supported platform (i.e. **Jet**/**Theia**/**WCOSS-Phase3**/**Cheyenne**/**Odin**/**Stampede**), run this command to build all the programs
+On any supported platform (i.e. **Jet**/**Theia**/**WCOSS-Phase3**/**Cheyenne**/**Odin**/**Stampede**), run this command to build all programs
 
   `$> cd sorc`  
   `$> build_all.sh`
+
+After the programs are built successfully, users can run the script `install_all.sh` to install the programs to the `exec` subdirectory as
+ 
+  `$> install_all.sh`
+
+and then link the static files to prepare for later FV3 runs.
+
+  `$> link_fix.sh`
+
