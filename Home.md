@@ -1,2 +1,2 @@
-* [[ FV3CAM workflow setup and run ]]
+* [[ FV3CAM Workflow Setup and Run ]]
 * [[ For developers ]]
