@@ -19,4 +19,4 @@ State of develop (HEAD) branch: develop
 
 Users must now clone the ufs-srweather-app repository to run the regional workflow with the FV3-SAR.  The ufs-srweather-app repository uses manage_externals to clone regional_workflow, along with the other respective repositories required to run the end-to-end system.
 
-For developers: [For developers: How to contribute, test, and review code for the regional_workflow repository](https://github.com/NOAA-EMC/regional_workflow/wiki/Development-of-regional-workflow)
+For developers: [How to contribute, test, and review code for the regional_workflow repository](https://github.com/NOAA-EMC/regional_workflow/wiki/Development-of-regional-workflow)
