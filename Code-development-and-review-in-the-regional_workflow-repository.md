@@ -1,23 +1,12 @@
-## Where to do development?
-
-* In authoritative (main) repository:
-  * Work for the upcoming implementation (who: members of global-workflow-developers team)
-  * Major new features or port work (who: generally code managers and/or members of global-workflow-developers team)
-* In a fork:
-  * Everything and everyone else
-  * How do I fork this repository? See the following GitHub documentation on forking repos: https://help.github.com/en/github/getting-started-with-github/fork-a-repo
-
 ## Protected branches
 
-The following global-workflow branches are protected by the code management team:
+The following regional_workflow branches are protected by the code management team:
 
 * develop (HEAD)
-* operations (kept aligned with current production)
-* master (old HEAD from VLab, held for history, no further development)
 
 These protected branches require the following to accept changes:
 
-1. a pull request with at least 1 reviewer sign-off
+1. a pull request with at least 2 reviewer sign-off
 2. a code manager to perform the commit
 
 Other authoritative repository branches may also be protected at the request of members of the global-workflow-developers team.
@@ -28,10 +17,10 @@ The following steps should be followed in order to make changes to the develop b
 
 1. Issue - Open issue to document changes. [Click here to open a new global-workflow issue.](https://github.com/NOAA-EMC/global-workflow/issues/new)
 2. GitFlow - Follow [GitFlow](https://nvie.com/posts/a-successful-git-branching-model/) procedures for development (branch names, forking vs branching, etc.). [Read more here about GitFlow at EMC.](https://docs.google.com/document/d/1H5McooP-ZmDIOhcy4zJwdFVk3DyjbJt_Nyqj4QGBRBU/edit?usp=sharing)
-3. To fork or not to fork? - If not working within authoritative repository create a fork of the authoritative repository. [Read more here about forking in GitHub.](https://help.github.com/en/github/getting-started-with-github/fork-a-repo)
-4. Branch - Create branch in either authoritative repository or fork of authoritative repository. See the "Where to do development?" section for how to determine where. Follow Gitflow conventions when creating branch.
+3. Fork the repository - [Read more here about forking in GitHub.](https://help.github.com/en/github/getting-started-with-github/fork-a-repo)
+4. Branch - Create a feature branch in your fork of the authoritative repository. Follow Gitflow conventions when creating branch.
 5. Development - Perform and test changes in branch. Document work in issue and mention issue number in commit messages to link your work to the issue (e.g. commit -m "Issue #23 - blah changes for what-not code"). Depending on changes the code managers may request or perform additional pre-commit tests.
-6. Pull request - When ready to merge changes back to develop branch, the lead developer should initiate a pull request (PR) of your branch (either fork or not) into the develop branch. [Read here about pull requests in GitHub.](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/about-pull-requests) Provide some information about the PR in the proper field, add at least one reviewer to the PR and assign the PR to one or more code managers (KateFriedman-NOAA & Hang-Lei-NOAA).
+6. Pull request - When ready to merge changes back to develop branch, the lead developer should initiate a pull request (PR) of your branch (either fork or not) into the develop branch. [Read here about pull requests in GitHub.](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/about-pull-requests) Provide some information about the PR in the proper field, add at least one reviewer from the code management team to the PR.
 7. Complete - When review and testing is complete a code manager will complete the pull request and subsequent merge/commit.
 8. Cleanup - When complete the lead developer should delete the branch and close the issue.
 
