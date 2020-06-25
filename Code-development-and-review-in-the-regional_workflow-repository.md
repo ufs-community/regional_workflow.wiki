@@ -9,11 +9,11 @@ The authoritative branch for the regional_workflow repository is the "develop" (
 
 A group of scientists from across multiple labs and organizations have volunteered to review pull requests to the develop branch:
 
-   NSSL: Larissa Reames (@LarissaReames-NOAA), Yunheng Wang (@ywangwof)
-   EMC: Ben Blake (@BenjaminBlake-NOAA), Matt Pyle (@MattPyle-NOAA), Ratko Vasic (@RatkoVasic-NOAA), Eric Aligo (@EricAligo-NOAA)
-   GSL: Jeff Beck (@JeffBeck-NOAA), Gerard Ketefian (@gsketefian), Linlin Pan (@panll)
-   NCAR: Julie Schramm @Schamm, Mike Kavulich (@kavulich), Laurie Carson (@
-   GLERL/UM: David Wright (
+    NSSL: Larissa Reames (@LarissaReames-NOAA), Yunheng Wang (@ywangwof)
+    EMC: Ben Blake (@BenjaminBlake-NOAA), Matt Pyle (@MattPyle-NOAA), Ratko Vasic (@RatkoVasic-NOAA), Eric Aligo (@EricAligo-NOAA)
+    GSL: Jeff Beck (@JeffBeck-NOAA), Gerard Ketefian (@gsketefian), Linlin Pan (@panll)
+    NCAR: Julie Schramm @Schamm, Mike Kavulich (@kavulich), Laurie Carson (@
+    GLERL/UM: David Wright (
 
 ## How to contribute changes into the develop (HEAD) branch
 
