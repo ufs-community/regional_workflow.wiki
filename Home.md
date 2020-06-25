@@ -9,7 +9,7 @@ Authoritative branch: develop
 **Code managers**
 
     Jeff Beck (@JeffBeck-NOAA / jeff.beck@noaa.gov)
-    Ben Blake (@BenBlake-NOAA / benjamin.blake@noaa.gov)
+    Ben Blake (@BenjaminBlake-NOAA / benjamin.blake@noaa.gov)
     Jacob Carley (JacobCarley-NOAA / jacob.carley@noaa.gov)
     Mike Kavulich (@mkavulich / kavulich@ncar.edu)
     Gerard Ketefian (@gsketefian / gerard.ketefian@noaa.gov)
