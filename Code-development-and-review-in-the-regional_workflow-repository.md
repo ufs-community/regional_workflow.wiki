@@ -1,17 +1,21 @@
-## Protected branches
+## Authoritative branch
 
-The following regional_workflow branches are protected by the code management team:
+The authoritative branch for the regional_workflow repository is the "develop" (HEAD) branch, which is protected by the code management team:
 
-* develop (HEAD)
+1. Any pull requests for this branch require approval by at least two code reviewers
+2. A code manager should perform the commit
 
-These protected branches require the following to accept changes:
+## Code review committee
 
-1. a pull request with at least 2 reviewer sign-off
-2. a code manager to perform the commit
+A group of scientists from across multiple labs and organizations have volunteered to review pull requests to the develop branch:
 
-Other authoritative repository branches may also be protected at the request of members of the global-workflow-developers team.
+   NSSL: Larissa Reames (@LarissaReames-NOAA), Yunheng Wang (@ywangwof)
+   EMC: Ben Blake (@BenjaminBlake-NOAA), Matt Pyle (@MattPyle-NOAA), Ratko Vasic (@RatkoVasic-NOAA), Eric Aligo (@EricAligo-NOAA)
+   GSL: Jeff Beck (@JeffBeck-NOAA), Gerard Ketefian (@gsketefian), Linlin Pan (@panll)
+   NCAR: Julie Schramm @Schamm, Mike Kavulich (@kavulich), Laurie Carson (@
+   GLERL/UM: David Wright (
 
-## How to get changes into develop (HEAD) branch
+## How to contribute changes into the develop (HEAD) branch
 
 The following steps should be followed in order to make changes to the develop branch of regional_workflow. Communication with code managers and the code review committee throughout the process is encouraged.
 
