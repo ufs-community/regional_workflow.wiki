@@ -12,8 +12,8 @@ A group of scientists from across multiple labs and organizations have volunteer
     NSSL: Larissa Reames (@LarissaReames-NOAA), Yunheng Wang (@ywangwof)
     EMC: Ben Blake (@BenjaminBlake-NOAA), Matt Pyle (@MattPyle-NOAA), Ratko Vasic (@RatkoVasic-NOAA), Eric Aligo (@EricAligo-NOAA)
     GSL: Jeff Beck (@JeffBeck-NOAA), Gerard Ketefian (@gsketefian), Linlin Pan (@panll)
-    NCAR: Julie Schramm @Schamm, Mike Kavulich (@kavulich), Laurie Carson (@
-    GLERL/UM: David Wright (
+    NCAR: Julie Schramm (@JulieSchramm), Mike Kavulich (@mkavulich), Laurie Carson (@llpcarson)
+    GLERL/UM: David Wright (@dmwright526)
 
 ## How to contribute changes into the develop (HEAD) branch
 
