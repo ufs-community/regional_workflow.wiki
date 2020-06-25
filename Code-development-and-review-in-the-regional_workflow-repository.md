@@ -39,7 +39,7 @@ The following steps should be followed in order to make changes to the develop b
 7. Attempt to target subject matter experts among the code review committee.  Tag committee members who are familiar with the modifications made in the PR so that the committee can provide effective and streamlined PR reviews and approvals. 
 8. If the PR is exceptionally complex, schedule a live code review to brief members of the code review committee either in-person or through a telecon.
 
-## How to sync fork with the authoritative repository
+## How to sync your fork with the authoritative repository
 
 As development in the main authoritative repository moves forward you will need to sync your fork's branches to stay up-to-date. Below is an example of how to sync your fork's copy of a branch with the authoritative repository copy. The branch name for the example will be "feature/new_thing". [Click here for documentation on syncing forks.](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/syncing-a-fork)
 
