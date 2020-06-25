@@ -7,7 +7,7 @@ The authoritative branch for the regional_workflow repository is the "develop" (
 
 ## Code review committee
 
-A group of scientists from across multiple labs and organizations have volunteered to review pull requests to the develop branch:
+A group of scientists from across multiple labs and organizations have volunteered to review pull requests for the develop branch:
 
     NSSL: Larissa Reames (@LarissaReames-NOAA), Yunheng Wang (@ywangwof)
     EMC: Ben Blake (@BenjaminBlake-NOAA), Matt Pyle (@MattPyle-NOAA), Ratko Vasic (@RatkoVasic-NOAA), Eric Aligo (@EricAligo-NOAA)
@@ -15,18 +15,25 @@ A group of scientists from across multiple labs and organizations have volunteer
     NCAR: Julie Schramm (@JulieSchramm), Mike Kavulich (@mkavulich), Laurie Carson (@llpcarson)
     GLERL/UM: David Wright (@dmwright526)
 
-## How to contribute changes into the develop (HEAD) branch
+## How to contribute changes to the develop (HEAD) branch
 
 The following steps should be followed in order to make changes to the develop branch of regional_workflow. Communication with code managers and the code review committee throughout the process is encouraged.
 
 1. Issue - Open issue to document changes. [Click here to open a new regional_workflow issue.](https://github.com/NOAA-EMC/regional_workflow/issues/new)
 2. GitFlow - Follow [GitFlow](https://nvie.com/posts/a-successful-git-branching-model/) procedures for development (branch names, forking vs branching, etc.). [Read more here about GitFlow within the UFS repositories here:](https://docs.google.com/document/d/1H5McooP-ZmDIOhcy4zJwdFVk3DyjbJt_Nyqj4QGBRBU/edit?usp=sharing)
 3. Fork the repository - [Read more here about forking in GitHub.](https://help.github.com/en/github/getting-started-with-github/fork-a-repo)
-4. Branch - Create a feature branch in your fork of the authoritative repository. Follow Gitflow conventions when creating branch.
-5. Development - Perform and test changes in branch. Document work in issue and mention issue number in commit messages to link your work to the issue (e.g. commit -m "Issue #23 - blah changes for what-not code"). Depending on changes the code managers may request or perform additional pre-commit tests.
-6. Pull request - When ready to merge changes back to develop branch, the lead developer should initiate a pull request (PR) of your branch (either fork or not) into the develop branch. [Read here about pull requests in GitHub.](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/about-pull-requests) Provide some information about the PR in the proper field, add at least one reviewer from the code management team to the PR.
-7. Complete - When review and testing is complete a code manager will complete the pull request and subsequent merge/commit.
-8. Cleanup - When complete the lead developer should delete the branch and close the issue.
+4. Feature Branch - Create a feature branch in your fork of the authoritative repository. Follow Gitflow conventions when creating the branch.
+5. Development - Perform and test changes in the branch. Document work in the issue and mention the issue number in commit messages to link your work to the issue (e.g. commit -m "Issue #23 - ...commit message... ").
+6. Pull request - When ready to merge changes back to the develop branch, the code developer should initiate a pull request (PR) of the feature branch into the develop branch. [Read here about pull requests in GitHub.](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/about-pull-requests) Provide some information about the PR in the proper field, and add tag all relevant reviewers from the code management team to the PR.
+7. Complete - When review and testing is complete a code manager will complete the pull request and subsequent merge.
+8. Cleanup - When complete, the code developer should delete the branch and close the issue.
+
+## Tips, best practices, and protocols to follow when issuing a PR
+
+1. Feature branches are intended to be short-lived, concentrated on code with a sole purpose, and applicable to a single PR.  These branches should be deleted, and a new feature branch created when subsequent code development continues.
+2. Code contributors should draw attention to the speed required for PR acceptance.  If a PR is particularly urgent, this information should be provided in the PR summary, and multiple code review committee members should be tagged to draw attention to this issue.
+3. Please follow separation of concerns and the overarching style guidelines that are outlined in the regional_workflow repository.  For example, module loads are only handled in the appropriate modulefiles, Rocoto always sets the work directory, j-jobs make the work directory, and ex-scripts require the work directory to exist.
+4. 
 
 ## How to sync fork with the authoritative repository
 
