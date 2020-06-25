@@ -2,7 +2,7 @@
 
 The authoritative branch for the regional_workflow repository is the "develop" (HEAD) branch, which is protected by the code management team:
 
-1. Any pull requests for this branch require approval by at least one code reviewer
+1. Pull requests for this branch require approval by at least one code reviewer
 2. A code manager should perform the commit
 
 ## Code review committee
