@@ -1,3 +1,22 @@
-* [[ FV3CAM Workflow Setup and Run ]]
-* [[ For developers ]]
-* [[ Development of regional workflow ]]
+Regional Workflow
+
+Workflow repository cloned by ufs-srweather-app to support the end-to-end FV3-SAR system (including pre-processing, model integration, and post-processing).
+
+State of develop (HEAD) branch: develop
+
+Code managers:
+
+    Jeff Beck (@JeffBeck-NOAA / jeff.beck@noaa.gov)
+    Ben Blake (@BenBlake-NOAA / ben.blake@noaa.gov)
+    Jacob Carley (JacobCarley-NOAA / jacob.carley@noaa.gov)
+    Mike Kavulich (@mkavulich / kavulich@ncar.edu)
+    Gerard Ketefian (@gsketefian / gerard.ketefian@noaa.gov)
+    Julie Schramm (@JulieSchramm / schramm@ucar.edu)
+    Ratko Vasic (@RatkoVasic-NOAA / ratko.vasic@noaa.gov)
+    Jamie Wolff  (@jwolff-ncar / jwolff@ncar.edu)
+
+Announcements
+
+Users must now clone the ufs-srweather-app repository to run the regional workflow with the FV3-SAR.  The ufs-srweather-app repository uses manage_externals to clone regional_workflow, along with the other respective repositories required to run the end-to-end system.
+
+For developers: How to contribute, test, and review code for the regional_workflow repository
