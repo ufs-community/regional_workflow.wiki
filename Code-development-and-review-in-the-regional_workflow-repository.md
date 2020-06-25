@@ -15,7 +15,7 @@ Other authoritative repository branches may also be protected at the request of 
 
 The following steps should be followed in order to make changes to the develop branch of regional_workflow. Communication with code managers and the code review committee throughout the process is encouraged.
 
-1. Issue - Open issue to document changes. [Click here to open a new global-workflow issue.](https://github.com/NOAA-EMC/global-workflow/issues/new)
+1. Issue - Open issue to document changes. [Click here to open a new regional_workflow issue.](https://github.com/NOAA-EMC/regional_workflow/issues/new)
 2. GitFlow - Follow [GitFlow](https://nvie.com/posts/a-successful-git-branching-model/) procedures for development (branch names, forking vs branching, etc.). [Read more here about GitFlow within the UFS repositories here:](https://docs.google.com/document/d/1H5McooP-ZmDIOhcy4zJwdFVk3DyjbJt_Nyqj4QGBRBU/edit?usp=sharing)
 3. Fork the repository - [Read more here about forking in GitHub.](https://help.github.com/en/github/getting-started-with-github/fork-a-repo)
 4. Branch - Create a feature branch in your fork of the authoritative repository. Follow Gitflow conventions when creating branch.
