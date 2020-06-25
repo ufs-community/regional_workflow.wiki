@@ -7,7 +7,7 @@ State of develop (HEAD) branch: develop
 **Code managers:**
 
     Jeff Beck (@JeffBeck-NOAA / jeff.beck@noaa.gov)
-    Ben Blake (@BenBlake-NOAA / ben.blake@noaa.gov)
+    Ben Blake (@BenBlake-NOAA / benjamin.blake@noaa.gov)
     Jacob Carley (JacobCarley-NOAA / jacob.carley@noaa.gov)
     Mike Kavulich (@mkavulich / kavulich@ncar.edu)
     Gerard Ketefian (@gsketefian / gerard.ketefian@noaa.gov)
