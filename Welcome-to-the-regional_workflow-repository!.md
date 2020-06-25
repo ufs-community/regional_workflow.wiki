@@ -4,7 +4,7 @@ Workflow repository cloned by ufs-srweather-app to support the end-to-end FV3-SA
 
 Authoritative branch: develop
 
-**Code managers:**
+**Code managers**
 
     Jeff Beck (@JeffBeck-NOAA / jeff.beck@noaa.gov)
     Ben Blake (@BenBlake-NOAA / benjamin.blake@noaa.gov)
