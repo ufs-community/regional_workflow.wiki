@@ -38,8 +38,6 @@ The following steps should be followed in order to make changes to the develop b
 6. Keep the scope of the PR in mind.  If it is extremely minor (change to the README file), note this in the PR message.  If it is an extensive PR, please attempt to test it on as many platforms as possible, and stress the necessity that it be tested on systems for which you do not have access.
 7. Attempt to target subject matter experts among the code review committee.  Tag committee members who are familiar with the modifications made in the PR so that the committee can provide effective and streamlined PR reviews and approvals. 
 8. If the PR is exceptionally complex, schedule a live code review to brief members of the code review committee either in-person or through a telecon.
-7. 
-
 
 ## How to sync fork with the authoritative repository
 
