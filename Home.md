@@ -2,7 +2,7 @@
 
 Workflow repository cloned by ufs-srweather-app to support the end-to-end FV3-SAR system (including pre-processing, model integration, and post-processing).
 
-State of develop (HEAD) branch: develop
+Authoritative branch: develop
 
 **Code managers:**
 
