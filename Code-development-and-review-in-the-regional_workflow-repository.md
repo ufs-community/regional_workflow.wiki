@@ -46,7 +46,7 @@ As development in the main authoritative repository moves forward you will need 
 1. Clone your fork and checkout branch that needs syncing:
 
 ```
-$ git clone https://github.com/JoeSchmo-NOAA/global-workflow.git ./fork
+$ git clone https://github.com/JoeSchmo-NOAA/regional_workflow.git ./fork
 $ cd fork
 $ git checkout feature/my_new_thing
 ```
@@ -54,7 +54,7 @@ $ git checkout feature/my_new_thing
 2. Add upstream info to your clone so it knows where to merge from. The term "upstream" refers to the authoritative repository from which the fork was created.
 
 ```
-$ git remote add upstream https://github.com/NOAA-EMC/global-workflow.git
+$ git remote add upstream https://github.com/NOAA-EMC/regional_workflow.git
 ```
 
 3. Fetch upstream information into clone:
