@@ -10,7 +10,7 @@ Authoritative branch: develop
 
     Jeff Beck (@JeffBeck-NOAA / jeff.beck@noaa.gov)
     Ben Blake (@BenjaminBlake-NOAA / benjamin.blake@noaa.gov)
-    Jacob Carley (JacobCarley-NOAA / jacob.carley@noaa.gov)
+    Jacob Carley (@JacobCarley-NOAA / jacob.carley@noaa.gov)
     Mike Kavulich (@mkavulich / kavulich@ncar.edu)
     Gerard Ketefian (@gsketefian / gerard.ketefian@noaa.gov)
     Julie Schramm (@JulieSchramm / schramm@ucar.edu)
