@@ -19,8 +19,6 @@ Depending on your application of the regional workflow, more comprehensive infor
 
 For code developers and reviewers: [How to contribute, test, and review code for the regional_workflow repository](https://github.com/NOAA-EMC/regional_workflow/wiki/Code-development-and-review-in-the-regional_workflow-repository).
 
-Authoritative branch: develop
-
 ### Code managers
 
     Jeff Beck (@JeffBeck-NOAA / jeff.beck@noaa.gov)
