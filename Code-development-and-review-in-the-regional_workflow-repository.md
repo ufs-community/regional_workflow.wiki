@@ -1,23 +1,23 @@
 ## Authoritative branch
 
-The authoritative branch for the regional_workflow repository is the "develop" (HEAD) branch, which is protected by the code management team:
+The main development branch for the regional_workflow repository is ``develop``, which is protected by the code management team:
 
 1. Pull requests for this branch require approval by at least one code reviewer
-2. A code manager should perform the commit
+2. A code manager should perform the review and the merge, but other contributors are welcome to provide comments/suggestions
 
 ## Code review committee
 
 Scientists from across multiple labs and organizations have volunteered to review pull requests for the develop branch:
 
     NSSL: Larissa Reames (@LarissaReames-NOAA), Yunheng Wang (@ywangwof)
-    EMC: Ben Blake (@BenjaminBlake-NOAA), Matt Pyle (@MattPyle-NOAA), Ratko Vasic (@RatkoVasic-NOAA), Eric Aligo (@EricAligo-NOAA)
+    EMC: Chan-Hoo Jeon(@Chan-Hoo.Jeon-NOAA), Ben Blake (@BenjaminBlake-NOAA), Matt Pyle (@MattPyle-NOAA), Ratko Vasic (@RatkoVasic-NOAA), Eric Aligo (@EricAligo-NOAA)
     GSL: Jeff Beck (@JeffBeck-NOAA), Gerard Ketefian (@gsketefian), Linlin Pan (@panll)
     NCAR: Julie Schramm (@JulieSchramm), Mike Kavulich (@mkavulich), Laurie Carson (@llpcarson)
     GLERL/UM: David Wright (@dmwright526)
 
-## How to contribute changes to the develop (HEAD) branch
+## How to contribute changes to the develop branch
 
-The following steps should be followed in order to make changes to the develop branch of regional_workflow. Communication with code managers and the code review committee throughout the process is encouraged.
+The following steps should be followed in order to make changes to the ``develop`` branch of ``regional_workflow``. Communication with code managers and the code review committee throughout the process is encouraged.
 
 1. Issue - Open issue to document changes. [Click here to open a new regional_workflow issue.](https://github.com/NOAA-EMC/regional_workflow/issues/new)
 2. GitFlow - Follow [GitFlow](https://nvie.com/posts/a-successful-git-branching-model/) procedures for development (branch names, forking vs branching, etc.). [Read more here about GitFlow within the UFS repositories here](https://docs.google.com/document/d/1H5McooP-ZmDIOhcy4zJwdFVk3DyjbJt_Nyqj4QGBRBU/edit?usp=sharing)
