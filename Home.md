@@ -22,10 +22,9 @@ For code developers and reviewers: [How to contribute, test, and review code for
 ### Code managers
 
     Jeff Beck (@JeffBeck-NOAA / jeff.beck@noaa.gov)
-    Ben Blake (@BenjaminBlake-NOAA / benjamin.blake@noaa.gov)
+    Chan-Hoo Jeon (@chan-hoo / chan-hoo.jeon@noaa.gov)
     Jacob Carley (@JacobCarley-NOAA / jacob.carley@noaa.gov)
     Mike Kavulich (@mkavulich / kavulich@ncar.edu)
     Gerard Ketefian (@gsketefian / gerard.ketefian@noaa.gov)
     Julie Schramm (@JulieSchramm / schramm@ucar.edu)
-    Ratko Vasic (@RatkoVasic-NOAA / ratko.vasic@noaa.gov)
     Jamie Wolff  (@jwolff-ncar / jwolff@ncar.edu)
