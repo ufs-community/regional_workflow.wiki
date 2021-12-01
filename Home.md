@@ -26,5 +26,4 @@ For code developers and reviewers: [How to contribute, test, and review code for
     Jacob Carley (@JacobCarley-NOAA / jacob.carley@noaa.gov)
     Mike Kavulich (@mkavulich / kavulich@ncar.edu)
     Gerard Ketefian (@gsketefian / gerard.ketefian@noaa.gov)
-    Julie Schramm (@JulieSchramm / schramm@ucar.edu)
     Jamie Wolff  (@jwolff-ncar / jwolff@ncar.edu)
