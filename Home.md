@@ -6,7 +6,7 @@ This repository contains the source code for the ``regional_workflow``. It is ty
   * Regional UFS Weather Model
   * Unified Post Processor (UPP)
 
-Users must clone the ``ufs-srweather-app`` repository to run the regional workflow which uses ``manage_externals`` to clone the regional workflow and any other repositories required to run the end-to-end system.
+Users must clone the ``ufs-srweather-app`` repository to run the regional workflow, which uses ``manage_externals`` to clone the regional workflow and any other repositories required to run the end-to-end system.
 
 ## Additional Information
 
