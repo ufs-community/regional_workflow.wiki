@@ -1,10 +1,10 @@
 # Welcome to the Regional Workflow wiki!
 
-This repository contains the source code for the ``regional_workflow``. It is typically used as an external component of the [UFS Short-Range Weather Application](https://github.com/ufs-community/ufs-srweather-app) umbrella repository which includes all of the components of the end-to-end FV3-SAR (Stand Alone Regional) system:
+This repository contains the source code for the ``regional_workflow``. It is typically used as an external component of the [UFS Short-Range Weather Application](https://github.com/ufs-community/ufs-srweather-app) umbrella repository, which includes all of the components of the end-to-end FV3-SAR (Stand Alone Regional) system:
 
-  * Pre-processing tasks
+  * Pre-processing tasks (UFS_UTILS)
   * Regional UFS Weather Model
-  * Unified Post Processor
+  * Unified Post Processor (UPP)
 
 Users must clone the ``ufs-srweather-app`` repository to run the regional workflow which uses ``manage_externals`` to clone the regional workflow and any other repositories required to run the end-to-end system.
 
@@ -17,7 +17,7 @@ Depending on your application of the regional workflow, more comprehensive infor
  * [Users Guide (develop)](https://ufs-srweather-app.readthedocs.io/en/develop/) Documentation may lag behind the head of the develop branch.
  * [UFS SRW App User Forum](https://forums.ufscommunity.org/forum/short-range-weatherconvection-allowing-application)
 
-For code developers and reviewers: [How to contribute, test, and review code for the regional_workflow repository](https://github.com/NOAA-EMC/regional_workflow/wiki/Code-development-and-review-in-the-regional_workflow-repository).
+For code developers and reviewers: [How to contribute and test code for the regional_workflow and SRW repositories](https://github.com/ufs-community/ufs-srweather-app/wiki/Contributor's-Guide).
 
 ### Code managers
 | Code Manager    | Contact                                      |
