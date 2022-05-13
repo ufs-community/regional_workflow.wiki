@@ -20,10 +20,11 @@ Depending on your application of the regional workflow, more comprehensive infor
 For code developers and reviewers: [How to contribute, test, and review code for the regional_workflow repository](https://github.com/NOAA-EMC/regional_workflow/wiki/Code-development-and-review-in-the-regional_workflow-repository).
 
 ### Code managers
-
-    Jeff Beck (@JeffBeck-NOAA / jeff.beck@noaa.gov)
-    Chan-Hoo Jeon (@chan-hoo / chan-hoo.jeon@noaa.gov)
-    Jacob Carley (@JacobCarley-NOAA / jacob.carley@noaa.gov)
-    Mike Kavulich (@mkavulich / kavulich@ncar.edu)
-    Gerard Ketefian (@gsketefian / gerard.ketefian@noaa.gov)
-    Jamie Wolff  (@jwolff-ncar / jwolff@ncar.edu)
+| Code Manager    | Contact                                      |
+------------------|----------------------------------------------|
+| Jeff Beck       | (@JeffBeck-NOAA / jeff.beck@noaa.gov)        |
+| Chan-Hoo Jeon   | (@chan-hoo / chan-hoo.jeon@noaa.gov)         |
+| Jacob Carley    | (@JacobCarley-NOAA / jacob.carley@noaa.gov)  |
+| Mike Kavulich   | (@mkavulich / kavulich@ncar.edu)             |
+| Gerard Ketefian | (@gsketefian / gerard.ketefian@noaa.gov)     |
+| Jamie Wolff     | (@jwolff-ncar / jwolff@ncar.edu)             |
