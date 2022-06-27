@@ -19,7 +19,7 @@ Depending on your application of the regional workflow, more comprehensive infor
 
 For code developers and reviewers: [How to contribute and test code for the regional_workflow and SRW repositories](https://github.com/ufs-community/ufs-srweather-app/wiki/Contributor's-Guide).
 
-### Code managers
+## Code managers
 | Code Manager    | Contact                                      |
 ------------------|----------------------------------------------|
 | Jeff Beck       | (@JeffBeck-NOAA / jeff.beck@noaa.gov)        |
