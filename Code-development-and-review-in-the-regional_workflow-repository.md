@@ -12,8 +12,8 @@ Scientists from across multiple labs and organizations have volunteered to revie
     NSSL: Yunheng Wang (@ywangwof)
     EMC: Chan-Hoo Jeon(@chan-hoo), Ben Blake (@BenjaminBlake-NOAA), Ratko Vasic (@RatkoVasic-NOAA)
     GSL: Jeff Beck (@JeffBeck-NOAA), Gerard Ketefian (@gsketefian), Linlin Pan (@panll), Christina Holt (@christinaholtNOAA), Christopher Harrop (@christopherwharrop-noaa), Daniel Abdi (@danielabdi-noaa)
-    EPIC: Mark Potts (@mark-a-potts), Jong Kim (@jkbk2004)
-    NCAR: Mike Kavulich (@mkavulich), Will Mayfield (@willmayfield), and Jamie Wolff (@jwolff-ncar) 
+    EPIC: Mark Potts (@mark-a-potts), Jong Kim (@jkbk2004), Natalie Perlin (@natalie-perlin), Gillian Petro (@gspetro-NOAA), Edward Snyder (@EdwardSnyder-NOAA)
+    NCAR: Mike Kavulich (@mkavulich), Will Mayfield (@willmayfield)
     GLERL/UM: David Wright (@dmwright526)
 
 ## How to contribute changes to the develop branch
