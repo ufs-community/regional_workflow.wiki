@@ -13,13 +13,13 @@ Users must clone the ``ufs-srweather-app`` repository to run the regional workfl
 Depending on your application of the regional workflow, more comprehensive information is available:
 
  * [UFS Short-Range Weather (SRW) Application wiki page](https://github.com/ufs-community/ufs-srweather-app/wiki) (Ctrl-click to open in a new tab or window.)
- * [Users Guide (v2.0.0 Release June 2021)](https://ufs-srweather-app.readthedocs.io/en/release-public-v2/)
+ * [Users Guide (v2.0.0 Release June 2022)](https://ufs-srweather-app.readthedocs.io/en/release-public-v2/)
  * [Users Guide (develop)](https://ufs-srweather-app.readthedocs.io/en/develop/) Documentation may lag behind the head of the develop branch.
  * [UFS SRW App User Forum](https://forums.ufscommunity.org/forum/short-range-weatherconvection-allowing-application)
 
-For code developers and reviewers: [How to contribute and test code for the regional_workflow and SRW repositories](https://github.com/ufs-community/ufs-srweather-app/wiki/Contributor's-Guide).
+For code developers and reviewers: [How to contribute and test code for the regional_workflow and SRW App repositories](https://github.com/ufs-community/ufs-srweather-app/wiki/Contributor's-Guide).
 
-## Code managers
+## Code Managers
 | Code Manager    | Contact                                      |
 ------------------|----------------------------------------------|
 | Jeff Beck       | (@JeffBeck-NOAA / jeff.beck@noaa.gov)        |
